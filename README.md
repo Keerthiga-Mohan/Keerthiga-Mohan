@@ -1,4 +1,4 @@
-# Hi, I'm Keerthiga M 
+# Hi, I'm Keerthiga M
 
 ### Full Stack Developer | Python | Django | MySQL | JavaScript
 
@@ -8,12 +8,21 @@ I enjoy developing practical web solutions, designing user-friendly interfaces, 
 
 ---
 
+### 🌐 Personal Portfolio
+
+Explore my personal developer portfolio to learn more about my skills, projects, education, and professional experience.
+
+**🔗 [Visit My Portfolio](https://keerthiga-mohan.github.io/portfolio/)**
+
+---
+
 ### About Me
 
 - Interested in Full Stack Web Development.
 - Working with Python, Django, Django REST Framework, and MySQL.
 - Experienced in developing dynamic websites and custom admin dashboards.
 - M.Sc. Computer Science – 91%.
+- B.Sc. Computer Science – 80%.
 - Interested in building real-world web applications and improving my technical skills.
 
 ---
@@ -24,6 +33,7 @@ I enjoy developing practical web solutions, designing user-friendly interfaces, 
 - HTML5
 - CSS3
 - JavaScript
+- Bootstrap
 - Responsive Web Design
 
 **Backend**
@@ -48,6 +58,7 @@ I enjoy developing practical web solutions, designing user-friendly interfaces, 
 A dynamic computer education institute website developed using Django, Django REST Framework, MySQL, HTML, CSS, and JavaScript.
 
 **Key Features:**
+
 - Dynamic Home, About, Courses, Gallery, Contact and Enquiry pages.
 - Custom Admin Login and Dashboard.
 - Course and Gallery Management (CRUD).
@@ -59,7 +70,7 @@ A dynamic computer education institute website developed using Django, Django RE
 
 **Technologies:** Python, Django, Django REST Framework, MySQL, HTML, CSS, JavaScript.
 
-🔗 **Project Repository:** [CSC Computer Education Website](https://github.com/Keerthiga-Mohan/CSC_Computer_Education_Vaniyambadi_Website)
+🔗 **[Project Repository](https://github.com/Keerthiga-Mohan/CSC_Computer_Education_Vaniyambadi_Website)**
 
 ---
 
@@ -71,7 +82,10 @@ To grow as a Full Stack Developer by building useful web applications, solving r
 
 ### Connect With Me
 
-- GitHub: [Keerthiga-Mohan](https://github.com/Keerthiga-Mohan)
+- **Portfolio:** [Visit Website](https://keerthiga-mohan.github.io/portfolio/)
+- **GitHub:** [Keerthiga-Mohan](https://github.com/Keerthiga-Mohan)
+- **LinkedIn:** [Connect with Me](https://www.linkedin.com/in/keerthiga-m-963985230/)
+- **Email:** [keerthigamohan28@gmail.com](mailto:keerthigamohan28@gmail.com)
 
 ---
 
